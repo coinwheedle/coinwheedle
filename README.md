@@ -1,6 +1,6 @@
 # CoinWheedle
 
-Gold farming, made fun. CoinWheedle keeps track of your gold in World of Warcraft: Forever, shows you which farms really pay, and turns the next one into a heist.
+Gold farming, made fun. CoinWheedle keeps track of your gold in World of Warcraft (WoW: Forever and Retail), shows you which farms really pay, and turns the next one into a heist.
 
 **[Go to the website](https://coinwheedle.pages.dev)** for photos, help and feedback.
 
